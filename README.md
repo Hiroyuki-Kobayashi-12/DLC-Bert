@@ -8,9 +8,9 @@ DLC26 後期「自然言語処理を学んでみよう 〜 BERTで、文章の�
 
 ## ドキュメント
 
-- [4カ月プランたたき台](docs/bert-4month-plan-draft.md)
+- [4カ月プラン](docs/bert-4month-plan.md)
 - [4カ月プラン スライド（Marp）](docs/bert-4month-plan-slides.md)
-- [環境構築 詳細設計書](docs/bert-environment-design-for-ms-copilot.md)
+- [環境構築の設計書](docs/bert-environment-design-for-ms-copilot.md)
 
 ## 実験の流れ（前期・顔検出の型を踏襲）
 
@@ -58,5 +58,5 @@ DLC-Bert/
 
 ## 状態
 
-- 4カ月プランと環境構築の設計はたたき台の段階で、すり合わせ中です
-- 学習データは、種データ（人間が書く）／生成AIによる拡張／ゴールデンテスト（人間だけ・学習に使わない）の3層構成を想定しています
+- 4カ月プランは [docs/bert-4month-plan.md](docs/bert-4month-plan.md) を土台に、参加者と相談しながら具体化していきます
+- 学習データは、種データ（参加者が自分で考えた文）／生成AIによる拡張／最終テスト用データ（学習や改善には使わない）の3種類を意識して、少しずつ増やしていく想定です
