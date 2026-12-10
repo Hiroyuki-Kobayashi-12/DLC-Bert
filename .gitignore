@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# モデル・学習成果物（Gitに載せない）
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+outputs/
+checkpoints/
+
+# データ（作成途中のものはGit管理外）
+data/raw/*
+!data/raw/README.md
+
+# 秘密情報・個人設定
+.env
+*.key
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
