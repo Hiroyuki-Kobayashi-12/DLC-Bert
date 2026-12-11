@@ -6,7 +6,7 @@
 
 - [bert-4month-plan.md](bert-4month-plan.md) — 4カ月プラン（土台）
 - [bert-environment-design-for-ms-copilot.md](bert-environment-design-for-ms-copilot.md) — 環境構築の設計書
-- [bert-4month-plan-slides.md](bert-4month-plan-slides.md) — Marpスライド（新しいプランに合わせて作り直し予定です）
+- [bert-4month-plan-slides.md](bert-4month-plan-slides.md) — Marpスライド（4カ月プランの説明用、全18枚）
 
 ## 今後追加するもの（設計書より）
 
