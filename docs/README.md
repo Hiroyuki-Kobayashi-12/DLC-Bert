@@ -7,6 +7,10 @@
 - [bert-4month-plan.md](bert-4month-plan.md) — 4カ月プラン（土台）
 - [bert-environment-design-for-ms-copilot.md](bert-environment-design-for-ms-copilot.md) — 環境構築の設計書
 - [bert-4month-plan-slides.md](bert-4month-plan-slides.md) — Marpスライド（4カ月プランの説明用、全18枚）
+- [slide-template/Slide.md](slide-template/Slide.md) — Marpテンプレート（各回の資料と最終まとめスライドはMarpで作り、この様式を使います）
+- [slide-template/design.md](slide-template/design.md) — スライド様式の説明
+
+スライドは、VS Codeに「Marp for VS Code」拡張機能を入れてファイルを開き、プレビュー（`Ctrl + Shift + V`）で確認できます。図解にHTMLを使っているため、初回にHTML有効化を聞かれたら有効にしてください（設定の「Markdown > Marp: Enable HTML」でも切り替えられます）。
 
 ## 今後追加するもの（設計書より）
 
@@ -15,4 +19,5 @@
 - `bert-glossary.md` — 用語集
 - `generation-prompts/` — 生成プロンプト置き場
 - `environment-setup.md` — ローカルとKaggleのセットアップ手順
+- `model-structure.md` — モデル構造の図と説明
 - `troubleshooting.md` — よくあるエラーと対処

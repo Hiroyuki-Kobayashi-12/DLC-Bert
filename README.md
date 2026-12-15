@@ -11,6 +11,9 @@ DLC26 後期「自然言語処理を学んでみよう 〜 BERTで、文章の�
 - [4カ月プラン](docs/bert-4month-plan.md)
 - [4カ月プラン スライド（Marp）](docs/bert-4month-plan-slides.md)
 - [環境構築の設計書](docs/bert-environment-design-for-ms-copilot.md)
+- [Marpテンプレート](docs/slide-template/Slide.md)（各回の資料と最終まとめスライドはMarpで作ります。様式の説明は [design.md](docs/slide-template/design.md)）
+
+スライドは、VS Codeに「Marp for VS Code」拡張機能を入れてファイルを開き、プレビュー（`Ctrl + Shift + V`）で確認できます。図解にHTMLを使っているため、初回にHTML有効化を聞かれたら有効にしてください（設定の「Markdown > Marp: Enable HTML」でも切り替えられます）。
 
 ## 実験の流れ（前期・顔検出の型を踏襲）
 
@@ -27,7 +30,7 @@ kaggle_line をファイル名順に実行して学習
 ↓
 tools で数値評価
 ↓
-results へ可視化・考察を記録
+results/<GitHubユーザー名>/ へ可視化・考察を記録
 ↓
 実験完了CommitへTagを付与
 ```
@@ -39,7 +42,7 @@ DLC-Bert/
 ├── data/         # データの置き場所（取り扱いルールは data/README.md）
 ├── kaggle_line/  # Kaggleで実行する学習コード（ファイル名順）
 ├── tools/        # ローカルで使う検証・評価・推論・チャット試作
-├── results/      # 各参加者の可視化と考察
+├── results/      # 各参加者の可視化と考察（results/<GitHubユーザー名>/ の下に各自置きます）
 ├── docs/         # 計画・設計・ガイド類
 └── README.md
 ```
@@ -55,6 +58,8 @@ DLC-Bert/
 7. 各自で評価結果を可視化し、結果を説明できる状態にする
 8. `main` は初期環境と年度ごとの整理に使用し、日常の実験では操作しない
 9. 大容量データ、モデル、秘密情報、個人情報をGitHubへ登録しない
+10. 参加人数は固定しません。各自の実験Branchと `results/<GitHubユーザー名>/` フォルダで進めるため、何人来ても大丈夫です
+11. 最終テスト用データはKaggleの学習では使わず、ローカルの評価だけで使います
 
 ## 状態
 
