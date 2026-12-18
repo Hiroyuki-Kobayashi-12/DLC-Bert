@@ -11,6 +11,7 @@ DLC26 後期「自然言語処理を学んでみよう 〜 BERTで、文章の�
 - [4カ月プラン](docs/bert-4month-plan.md)
 - [4カ月プラン スライド（Marp）](docs/bert-4month-plan-slides.md)
 - [環境構築の設計書](docs/bert-environment-design-for-ms-copilot.md)
+- [現状説明スライド（Marp）](docs/bert-current-status-slides.md)
 - [Marpテンプレート](docs/slide-template/Slide.md)（各回の資料と最終まとめスライドはMarpで作ります。様式の説明は [design.md](docs/slide-template/design.md)）
 
 スライドは、VS Codeに「Marp for VS Code」拡張機能を入れてファイルを開き、プレビュー（`Ctrl + Shift + V`）で確認できます。図解にHTMLを使っているため、初回にHTML有効化を聞かれたら有効にしてください（設定の「Markdown > Marp: Enable HTML」でも切り替えられます）。
